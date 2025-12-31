@@ -1,0 +1,9 @@
+.env
+.junie
+/tmp
+*.exe
+*.log
+*.log
+*.exe
+/tmp/*.log
+build-errors.log
