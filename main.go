@@ -20,7 +20,7 @@ func main() {
 	}
 	defer c.Close()
 
-	w := tworker.New(c, "MasterQueue", tworker.Options{})
+	w := tworker.New(c, "DEFAULT_TASK_QUEUE", tworker.Options{})
 
 	// 🔥 ONE LINE TO REGISTER EVERYTHING
 	worker.RegisterAll(w, db)
